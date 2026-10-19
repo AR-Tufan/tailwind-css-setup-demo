@@ -1,0 +1,7 @@
+{
+  "name": "proj",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tailwindcss -i ./src/tailwind.css -o ./output/tailwind.css -w"
+  }
+}
